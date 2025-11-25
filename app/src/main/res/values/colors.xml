@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="very_weak">#E44949</color>   <!-- < 1.0 -->
+    <color name="weak">#E4994B</color>        <!-- 1.0 - 5.0 -->
+    <color name="strong">#B8D743</color>      <!-- 5.0 - 10.0 -->
+    <color name="very_strong">#62DB55</color> <!-- > 10.0 -->
+
+</resources>
